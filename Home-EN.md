@@ -46,7 +46,7 @@ The Skill Tree is the core of the mod, currently divided into four main branches
     * **Sword Flight**: Ride your sword and fly through the skies.
     * **Sacrificial Strike**: Unleash a devastating blow while airborne.
     * **Zhu Rong's Blessing**: Devour Magma Cream to empower your attacks.
-* [**View All Combat Skills**](Skill-Tree-Combat)
+* [**View All Combat Skills**](Skill-Tree-Combat-EN)
 
 ### 🏃 Survival Skills
 *Survive in harsh environments and move like the wind.*
